@@ -1,0 +1,59 @@
+/* ============================================================
+   ВЕРСИЯ 2 — РЕЗИНОВАЯ
+   Только относительные единицы: %, vw, vh, em.
+   Ни одного медиазапроса и ни одного фиксированного px
+   в размерах контента. Всё масштабируется непрерывно вслед
+   за окном — промежуточных состояний нет.
+   ============================================================ */
+
+.hero {
+  min-height: 100vh;
+}
+
+.hero__inner {
+  width: 90%;
+  margin: 0 auto;
+  padding: 6vw 0;
+  gap: 3.4vw;
+}
+
+.hero__copy {
+  width: 52%;
+}
+
+.eyebrow {
+  font-size: 0.72vw;
+  margin-bottom: 1.7vw;
+}
+
+.hero__title {
+  font-size: 4.9vw;
+  line-height: 1.05;
+  margin-bottom: 1.5vw;
+}
+
+.hero__lead {
+  font-size: 1.32vw;
+  line-height: 1.6;
+  max-width: 92%;
+  margin-bottom: 2.3vw;
+}
+
+.btn {
+  font-size: 0.78vw;
+  padding: 1.15vw 2.1vw;
+}
+
+.hero__note {
+  font-size: 0.72vw;
+}
+
+.hero__media {
+  width: 44.6%;
+  border-radius: 1.16vw;
+}
+
+.hero__media img {
+  width: 100%;
+  height: auto;
+}

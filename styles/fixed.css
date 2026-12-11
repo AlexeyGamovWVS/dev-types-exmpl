@@ -1,0 +1,63 @@
+/* ============================================================
+   ВЕРСИЯ 1 — ФИКСИРОВАННАЯ
+   Всё в пикселях. Ширина страницы закреплена: при сужении
+   окна элементы не уменьшаются, появляется горизонтальная
+   прокрутка. Ни одного медиазапроса, ни одного процента
+   в размерах контента.
+   ============================================================ */
+
+body {
+  /* страница не сжимается уже 1240 px */
+  min-width: 1240px;
+}
+
+.hero {
+  /* высота секции тоже фиксированная */
+  min-height: 780px;
+}
+
+.hero__inner {
+  width: 1120px;
+  margin: 0 auto;
+  padding: 80px 0;
+  gap: 64px;
+}
+
+.hero__copy {
+  flex: 0 0 560px;
+  width: 560px;
+}
+
+.eyebrow {
+  margin-bottom: 26px;
+}
+
+.hero__title {
+  font-size: 74px;
+  line-height: 1.02;
+  margin-bottom: 24px;
+}
+
+.hero__lead {
+  font-size: 19px;
+  line-height: 30px;
+  max-width: 520px;
+  margin-bottom: 36px;
+}
+
+.btn {
+  font-size: 14px;
+  padding: 18px 30px;
+}
+
+.hero__media {
+  flex: 0 0 496px;
+  width: 496px;
+  height: 279px;
+}
+
+.hero__media img {
+  width: 496px;
+  height: 279px;
+  object-fit: cover;
+}

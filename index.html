@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Четыре версии hero-секции</title>
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow page__eyebrow"><span class="eyebrow__dot"></span>Демонстрация поведения вёрстки</p>
+    <h1 class="page__title">Четыре версии одной hero-секции</h1>
+    <p class="page__lead">
+      Контент и оформление одинаковые — отличается только поведение при изменении размера окна.
+      Откройте любую версию и тяните окно: HUD в левом нижнем углу показывает ширину окна,
+      ширину документа и активный брейкпоинт.
+    </p>
+
+    <section class="cards" aria-label="Версии">
+      <a class="card" href="hero-fixed.html">
+        <span class="card__num">01 / FIXED</span>
+        <h2 class="card__name">Фиксированная</h2>
+        <p class="card__text">
+          Всё в пикселях. Ниже 1240 px страница не сжимается: элементы сохраняют размер,
+          появляется горизонтальная прокрутка.
+        </p>
+        <span class="card__unit">px · min-width · без медиазапросов</span>
+      </a>
+
+      <a class="card" href="hero-fluid.html">
+        <span class="card__num">02 / FLUID</span>
+        <h2 class="card__name">Резиновая</h2>
+        <p class="card__text">
+          Размеры в процентах и vw. Страница сжимается и растягивается непрерывно,
+          без промежуточных состояний и без переключений.
+        </p>
+        <span class="card__unit">% · vw · ни одного медиазапроса</span>
+      </a>
+
+      <a class="card" href="hero-adaptive.html">
+        <span class="card__num">03 / ADAPTIVE</span>
+        <h2 class="card__name">Адаптивная</h2>
+        <p class="card__text">
+          Пиксели и три брейкпоинта: 1024, 768, 480. Внутри диапазона ничего не меняется,
+          на границе дизайн переключается скачком.
+        </p>
+        <span class="card__unit">px · media 1024 / 768 / 480</span>
+      </a>
+
+      <a class="card" href="hero-responsive.html">
+        <span class="card__num">04 / RESPONSIVE</span>
+        <h2 class="card__name">Responsive</h2>
+        <p class="card__text">
+          Гибкая сетка grid, clamp() для текста и отступов, картинка с aspect-ratio,
+          медиазапросы под основные разрешения.
+        </p>
+        <span class="card__unit">grid · clamp · max-width · media</span>
+      </a>
+    </section>
+
+    <section class="notes" aria-label="Как записывать">
+      <div class="note">
+        <span class="note__idx">01</span>
+        <p><b>Запись.</b> Откройте версию на весь экран и плавно тяните окно от ~1600 px до ~360 px, затем обратно.</p>
+      </div>
+      <div class="note">
+        <span class="note__idx">02</span>
+        <p><b>HUD.</b> Четыре строки: ширина окна, высота, ширина документа и активный режим. Оранжевая строка — появилась прокрутка.</p>
+      </div>
+      <div class="note">
+        <span class="note__idx">03</span>
+        <p><b>Навигация.</b> Переключатель версий закреплён в левом верхнем углу, размеры у него фиксированные.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

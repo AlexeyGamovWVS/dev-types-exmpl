@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1 · Фиксированная вёрстка</title>
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/fixed.css">
+</head>
+<body data-mode="fixed">
+  <nav class="nav" aria-label="Версии hero">
+    <a href="index.html">Обзор</a>
+    <a href="hero-fixed.html" aria-current="page">1 · Fixed</a>
+    <a href="hero-fluid.html">2 · Fluid</a>
+    <a href="hero-adaptive.html">3 · Adaptive</a>
+    <a href="hero-responsive.html">4 · Responsive</a>
+  </nav>
+
+  <main class="hero">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Платформа для проектных команд</p>
+        <h1 class="hero__title">Соберите команду вокруг результата</h1>
+        <p class="hero__lead">Задачи, сроки и люди на одном экране — без бесконечных созвонов и таблиц, которые никто не открывает.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#">Начать бесплатно</a>
+          <span class="hero__note">14 дней, карта не нужна</span>
+        </div>
+      </div>
+      <figure class="hero__media">
+        <img src="assets/hero-planes.webp" alt="Абстрактная геометрическая композиция" width="1024" height="576">
+      </figure>
+    </div>
+  </main>
+
+  <aside class="hud" aria-hidden="true">
+    <div class="hud__row"><span>viewport</span><span class="hud__val" data-w>—</span></div>
+    <div class="hud__row"><span>height</span><span class="hud__val" data-h>—</span></div>
+    <div class="hud__row"><span>document</span><span class="hud__val" data-doc>—</span></div>
+    <div class="hud__mode" data-mode>—</div>
+    <div class="hud__bar"><div class="hud__fill" data-fill></div></div>
+    <div class="hud__warn">↔ горизонтальная прокрутка</div>
+  </aside>
+
+  <script src="scripts/hud.js"></script>
+</body>
+</html>

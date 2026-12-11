@@ -1,0 +1,89 @@
+/* ============================================================
+   ВЕРСИЯ 4 — RESPONSIVE
+   Гибкая сетка (grid), гибкие размеры через clamp(), гибкая
+   картинка (max-width + aspect-ratio) и медиазапросы под
+   основные разрешения. Сетка перестраивается, а не ломается.
+   ============================================================ */
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(20px, 4.5vw, 72px);
+  width: min(1180px, calc(100% - 2 * clamp(20px, 6vw, 64px)));
+  margin-inline: auto;
+  padding-block: clamp(40px, 8vh, 110px);
+}
+
+.eyebrow {
+  font-size: clamp(10px, 0.85vw, 11px);
+  margin-bottom: clamp(12px, 1.6vw, 24px);
+}
+
+.hero__title {
+  font-size: clamp(30px, 6.2vw, 72px);
+  line-height: 1.04;
+  margin-bottom: clamp(14px, 1.8vw, 24px);
+}
+
+.hero__lead {
+  font-size: clamp(15px, 1.35vw, 19px);
+  line-height: 1.6;
+  max-width: 46ch;
+  margin-bottom: clamp(20px, 2.6vw, 38px);
+}
+
+.btn {
+  font-size: clamp(12px, 1.05vw, 14px);
+  padding: clamp(14px, 1.4vw, 18px) clamp(20px, 2.2vw, 30px);
+}
+
+.hero__note {
+  font-size: clamp(10px, 0.9vw, 11px);
+}
+
+.hero__media {
+  width: 100%;
+  max-width: 100%;
+  border-radius: clamp(12px, 1.2vw, 18px);
+}
+
+.hero__media img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* ---------- планшет: сетка складывается в одну колонку ---------- */
+@media (max-width: 900px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: clamp(24px, 4vw, 40px);
+  }
+
+  .hero__lead {
+    max-width: 60ch;
+  }
+
+  .hero__media {
+    order: 0;
+  }
+}
+
+/* ---------- смартфон ---------- */
+@media (max-width: 600px) {
+  .hero__inner {
+    width: calc(100% - 36px);
+    padding-block: 32px;
+  }
+
+  .hero__actions {
+    gap: 12px;
+  }
+
+  .hero__note {
+    flex: 1 1 100%;
+  }
+}
