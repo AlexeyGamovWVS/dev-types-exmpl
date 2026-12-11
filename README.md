@@ -4,7 +4,7 @@
 
 Контент и оформление во всех версиях одинаковые — отличается только поведение раскладки.
 
-![Визуальный блок hero](source/assets/hero-planes.webp)
+![Визуальный блок hero](https://github.com/AlexeyGamovWVS/dev-types-exmpl/assets/hero-planes.webp)
 
 ## Что внутри
 
